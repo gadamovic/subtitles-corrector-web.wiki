@@ -1,4 +1,4 @@
-1. # Execute prepare minor release workflow
+1. ## Execute prepare minor release workflow
 This workflow is executed manually and its purpose is to bump the Maven minor version by one, commit git tag with that version and prepare the project for the next development cycle. 
 * Steps **Checkout repository** and **Set up JDK** checkout the code on the runner and prepare java environment
 * **Configure Git identity** use git config to set the name and email of the user that will be used on the runner.
